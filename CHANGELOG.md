@@ -8,6 +8,8 @@ changes.
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-03
+
 ### Fixed
 
 - The titles of the banner and of the preferences are paragraphs instead of `h2` headings. The banner is rendered at
@@ -24,5 +26,6 @@ changes.
 - `channel_code_provider` option, to record the site or channel on which the visitor consented.
 - Translations in English, French and German, worded for any site rather than for a shop.
 
-[Unreleased]: https://github.com/FlorentinGarnier/cookie-consent-bundle/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/FlorentinGarnier/cookie-consent-bundle/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/FlorentinGarnier/cookie-consent-bundle/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/FlorentinGarnier/cookie-consent-bundle/releases/tag/v0.1.0
