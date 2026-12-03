@@ -8,6 +8,12 @@ changes.
 
 ## [Unreleased]
 
+### Fixed
+
+- The titles of the banner and of the preferences are paragraphs instead of `h2` headings. The banner is rendered at
+  the top of the page, so its headings came before the main heading of every page and broke its outline, which SEO
+  audits report.
+
 ## [0.1.0] - 2026-11-12
 
 ### Added
