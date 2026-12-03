@@ -69,6 +69,19 @@ final class TemplatesTest extends KernelTestCase
         self::assertStringContainsString('class="cookie-consent__link" href="/privacy"', $html);
     }
 
+    /**
+     * The banner is rendered at the top of the page: a heading there would come before the main heading of the page
+     * and break its outline.
+     */
+    public function testTheBannerAddsNoHeadingToTheOutlineOfThePage(): void
+    {
+        $html = self::render('banner');
+
+        self::assertDoesNotMatchRegularExpression('/<h[1-6][\s>]/i', $html);
+        self::assertStringContainsString('<p class="cookie-consent__title" id="cookie-consent-title">', $html);
+        self::assertStringContainsString('<p class="cookie-consent__title" id="cookie-consent-dialog-title">', $html);
+    }
+
     public function testTheGoogleTagsAreDeniedEverythingUntilTheVisitorConsents(): void
     {
         self::assertStringContainsString(

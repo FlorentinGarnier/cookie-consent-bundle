@@ -9,7 +9,7 @@
     <section class="cookie-consent__banner" data-cookie-consent-banner aria-labelledby="cookie-consent-title" aria-describedby="cookie-consent-text" hidden>
         <div class="cookie-consent__banner-inner">
             <div class="cookie-consent__body">
-                <h2 class="cookie-consent__title" id="cookie-consent-title">{{ 'florentin_garnier_cookie_consent.banner.title'|trans }}</h2>
+                <p class="cookie-consent__title" id="cookie-consent-title">{{ 'florentin_garnier_cookie_consent.banner.title'|trans }}</p>
                 <p class="cookie-consent__text" id="cookie-consent-text">
                     {{ 'florentin_garnier_cookie_consent.banner.text'|trans }}
                     {% if privacy_policy_url %}
@@ -28,7 +28,7 @@
 
     <dialog class="cookie-consent__dialog" data-cookie-consent-dialog aria-labelledby="cookie-consent-dialog-title">
         <div class="cookie-consent__dialog-header">
-            <h2 class="cookie-consent__title" id="cookie-consent-dialog-title">{{ 'florentin_garnier_cookie_consent.preferences.title'|trans }}</h2>
+            <p class="cookie-consent__title" id="cookie-consent-dialog-title">{{ 'florentin_garnier_cookie_consent.preferences.title'|trans }}</p>
             <button type="button" class="cookie-consent__close" data-cookie-consent-action="close" aria-label="{{ 'florentin_garnier_cookie_consent.ui.close'|trans }}">
                 <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
             </button>
